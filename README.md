@@ -6,7 +6,7 @@ Senior iOS engineer with 10+ years shipping apps on the App Store. I build iOS, 
 
 ## Skills
 
-- **Apple:** Swift, SwiftUI, UIKit, Objective-C, tvOS, watchOS, StoreKit, AVFoundation, MapKit, push notifications
+- **Apple:** Swift, SwiftUI, UIKit, Objective-C, tvOS, watchOS, StoreKit, AVFoundation, MapKit, push notifications, SpriteKit, SceneKit
 - **Apps and APIs:** React Native, Expo, TypeScript, Kotlin, REST, GraphQL, Node.js, Python
 - **Architecture:** MVVM, VIPER, Coordinator, Clean Architecture
 - **Delivery:** Xcode, XCTest, Fastlane, CI/CD, Git, Firebase, TestFlight and App Store release
