@@ -1,18 +1,42 @@
 # Parveen Khan
 
-I build iOS and React Native apps for product teams and small businesses.
+Senior iOS engineer with 10+ years shipping apps on the App Store. I build iOS, tvOS, watchOS, and React Native products, and I can own the API beside the mobile app.
 
-A project can be the mobile app on its own, or the app plus a small API and an admin desk. Client repositories stay private. This page is the portfolio. Source is public only on demos I own.
+**Jaipur, India. Open to full-time roles, startup teams, and freelance projects.**
 
-**Based in India. Open to full-time roles, startup teams, and freelance projects.**
+## Skills
 
-## What I take on
+- **Apple:** Swift, SwiftUI, UIKit, Objective-C, tvOS, watchOS, StoreKit, AVFoundation, MapKit, push notifications
+- **Apps and APIs:** React Native, Expo, TypeScript, Kotlin, REST, GraphQL, Node.js, Python
+- **Architecture:** MVVM, VIPER, Coordinator, Clean Architecture
+- **Delivery:** Xcode, XCTest, Fastlane, CI/CD, Git, Firebase, TestFlight and App Store release
 
-- iOS apps in Swift and SwiftUI
-- React Native apps with Expo
-- A Node.js or Python API next to the mobile app
+## Experience
 
-For a full-time or startup role, I can join the product team and own the mobile app. For a freelance build, we agree on the screens, the price, and half the fee before the work starts.
+- **Senior iOS Engineer, Innovatise (MyFitApp)** — Mar 2025 – 2026. Native iOS on a live fitness product, plus Android support, watchOS, REST and GraphQL, and App Store releases.
+- **Senior iOS Engineer, OVYO** — May 2023 – Oct 2024. TOD on iOS and tvOS: AVPlayer playback, StoreKit subscriptions, VIPER and MVVM.
+- **Principal iOS / tvOS Engineer, Airtel Digital** — Oct 2021 – Mar 2023. Airtel Xstream.
+- **iOS and React Native Developer, Dotsquares** — Aug 2018 – Oct 2021.
+- **iOS Developer, Cyfuture** — Sep 2017 – Jul 2018.
+- **iOS Developer, Master's Infosoft** — Jul 2015 – Jul 2017.
+
+M.Tech in Computer Science, JECRC University, Jaipur. B.Tech in Information Technology, Sobhasaria Engineering College, Sikar.
+
+## Production apps
+
+Source for client products stays private. I can walk through the work on a call.
+
+### MyFitApp
+
+Fitness product at Innovatise. Swift and SwiftUI features, UIKit, Combine, watchOS, REST, GraphQL, and the path from development to the App Store.
+
+### TOD
+
+Streaming app at OVYO, on iOS and tvOS. Live and TV playback, in-app subscriptions, and a modular client for GraphQL and REST.
+
+### Airtel Xstream
+
+iOS and tvOS app at Airtel Digital.
 
 ## Work you can open
 
@@ -26,27 +50,25 @@ Home-services product. A customer books a visit, a provider runs the job, and an
 
 ### [WomenFit](https://github.com/parveenkhan/WomenFitLifeStage)
 
-SwiftUI fitness app built around a life stage. After sign-in, the app has Home, Workouts, Nutrition, Community, and Profile. Home shows the week's session progress, today's workout, and a nutrition note.
+SwiftUI fitness app built around a life stage. After sign-in, the app has Home, Workouts, Nutrition, Community, and Profile.
 
 ### [MedBook](https://github.com/parveenkhan/MedBook)
 
 Smaller iOS sample. Search for books, sort the list, and bookmark one for later.
 
-## Private product work
-
-The source for these apps is closed. I can walk through a product on a call.
+## More private work
 
 ### Shopping app for a home and gifting brand
 
-SwiftUI shop: home, categories, product pages, bag, wishlist, checkout, payments, orders, addresses, notifications, support chat, and try-on. A private Python API covers sign-in, catalogue, cart, and wishlist.
+SwiftUI shop: catalogue, bag, wishlist, checkout, payments, orders, notifications, support chat, and try-on. A private Python API covers sign-in, catalogue, cart, and wishlist.
 
 ### IlmPlay
 
-SwiftUI video app: browse, play, save videos, recently watched, and account. The code is split into modules for design, domain, data, network, home, library, and account.
+SwiftUI video app: browse, play, save videos, recently watched, and account.
 
 ### Property inspection
 
-SwiftUI app for site work: sign-in, inspections, a work list, service requests, and planned maintenance.
+SwiftUI app for site work: inspections, a work list, service requests, and planned maintenance.
 
 ### eSnag One
 
@@ -55,10 +77,6 @@ iOS app for building and unit snagging: search, inspection, locations, and check
 ### Fit for Life
 
 iOS fitness app: home and gym workouts, programs, nutrition notes, and video.
-
-## Stack
-
-Swift, SwiftUI, UIKit, React Native, Expo, TypeScript, React, Node.js, Python, REST
 
 ## Contact
 
