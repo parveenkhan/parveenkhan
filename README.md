@@ -24,11 +24,13 @@ M.Tech in Computer Science, JECRC University, Jaipur. B.Tech in Information Tech
 
 ## Production apps
 
-Source for client products stays private. I can walk through the work on a call.
+Source for client products stays private. The pictures below are the public App Store screenshots, stored in this repository under `screenshots/`.
 
 ### MyFitApp
 
 Fitness product at Innovatise. Swift and SwiftUI features, UIKit, Combine, watchOS, REST, GraphQL, and the path from development to the App Store.
+
+<img src="screenshots/myfitapp-1.jpg" alt="myFitApp club home" width="180"> <img src="screenshots/myfitapp-2.jpg" alt="myFitApp workouts and live video" width="180">
 
 - [App Store — myFitApp](https://apps.apple.com/app/myfitapp/id425694965)
 - [Google Play — myFitApp](https://play.google.com/store/apps/details?id=com.innovatise.myfitapp)
@@ -39,12 +41,16 @@ Fitness product at Innovatise. Swift and SwiftUI features, UIKit, Combine, watch
 
 Streaming app at OVYO, on iOS and tvOS. Live and TV playback, in-app subscriptions, and a modular client for GraphQL and REST.
 
+<img src="screenshots/tod-1.jpg" alt="TOD sports home" width="180"> <img src="screenshots/tod-2.jpg" alt="TOD live match playback" width="180">
+
 - [App Store — iPhone, iPad, and Apple TV](https://apps.apple.com/app/tod-by-bein/id1585841527)
 - [Google Play](https://play.google.com/store/apps/details?id=com.todtv.tod)
 
 ### Airtel Xstream Play
 
 iOS and tvOS app at Airtel Digital.
+
+<img src="screenshots/airtel-xstream-1.jpg" alt="Airtel Xstream Play series screen" width="180"> <img src="screenshots/airtel-xstream-2.jpg" alt="Airtel Xstream Play home" width="180">
 
 - [App Store — iPhone, iPad, and Apple TV](https://apps.apple.com/in/app/airtel-xstream-play/id1000556753)
 - [Google Play](https://play.google.com/store/apps/details?id=tv.accedo.airtel.wynk)
