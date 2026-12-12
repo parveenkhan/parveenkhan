@@ -6,7 +6,7 @@ Senior iOS engineer with 10+ years shipping apps on the App Store. I build iOS, 
 
 ## Skills
 
-- **Apple:** Swift, SwiftUI, UIKit, Objective-C, tvOS, watchOS, StoreKit, AVFoundation, MapKit, push notifications, SpriteKit, SceneKit
+- **Apple:** Swift, SwiftUI, UIKit, Objective-C, tvOS, watchOS, StoreKit, AVFoundation, MapKit, push notifications
 - **Apps and APIs:** React Native, Expo, TypeScript, Kotlin, REST, GraphQL, Node.js, Python
 - **Architecture:** MVVM, VIPER, Coordinator, Clean Architecture
 - **Delivery:** Xcode, XCTest, Fastlane, CI/CD, Git, Firebase, TestFlight and App Store release
@@ -30,13 +30,25 @@ Source for client products stays private. I can walk through the work on a call.
 
 Fitness product at Innovatise. Swift and SwiftUI features, UIKit, Combine, watchOS, REST, GraphQL, and the path from development to the App Store.
 
+- [App Store — myFitApp](https://apps.apple.com/app/myfitapp/id425694965)
+- [Google Play — myFitApp](https://play.google.com/store/apps/details?id=com.innovatise.myfitapp)
+- [App Store — myFitApp now](https://apps.apple.com/app/myfitapp-now/id1225938966)
+- [Google Play — myFitApp now](https://play.google.com/store/apps/details?id=com.innovatise.myfitappuk)
+
 ### TOD
 
 Streaming app at OVYO, on iOS and tvOS. Live and TV playback, in-app subscriptions, and a modular client for GraphQL and REST.
 
-### Airtel Xstream
+- [App Store — iPhone, iPad, and Apple TV](https://apps.apple.com/app/tod-by-bein/id1585841527)
+- [Google Play](https://play.google.com/store/apps/details?id=com.todtv.tod)
+
+### Airtel Xstream Play
 
 iOS and tvOS app at Airtel Digital.
+
+- [App Store — iPhone, iPad, and Apple TV](https://apps.apple.com/in/app/airtel-xstream-play/id1000556753)
+- [Google Play](https://play.google.com/store/apps/details?id=tv.accedo.airtel.wynk)
+- [Google Play — Android TV](https://play.google.com/store/apps/details?id=tv.airtel.xstream.tvapp)
 
 ## Work you can open
 
