@@ -4,7 +4,7 @@ I build iOS and React Native apps for product teams and small businesses.
 
 A project can be the mobile app on its own, or the app plus a small API and an admin desk. Client repositories stay private. This page is the portfolio. Source is public only on demos I own.
 
-**Based in India. Available for freelance work.**
+**Based in India. Open to full-time roles, startup teams, and freelance projects.**
 
 ## What I take on
 
@@ -12,7 +12,7 @@ A project can be the mobile app on its own, or the app plus a small API and an a
 - React Native apps with Expo
 - A Node.js or Python API next to the mobile app
 
-A project starts with a fixed set of screens, a price, and half the fee before the build.
+For a full-time or startup role, I can join the product team and own the mobile app. For a freelance build, we agree on the screens, the price, and half the fee before the work starts.
 
 ## Work you can open
 
@@ -62,4 +62,4 @@ Swift, SwiftUI, UIKit, React Native, Expo, TypeScript, React, Node.js, Python, R
 
 ## Contact
 
-Message me on GitHub to start a project.
+Message me on GitHub about a full-time role, a startup, or a freelance project.
